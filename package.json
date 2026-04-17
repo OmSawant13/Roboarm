@@ -1,13 +1,13 @@
 {
-  "name": "javascript-robot-hmi",
-  "version": "1.0.1",
-  "description": "Javascript Robot HMI",
-  "main": "index.js",
+  "name": "RoboGui-Arm",
+  "version": "1.0.0",
+  "description": "6-DOF Robotic Arm HMI with AI Gesture Control",
+  "main": "index.html",
   "scripts": {
     "start": "lite-server",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "author": "glumb",
+  "author": "OmSawant13",
   "license": "MIT",
   "dependencies": {
     "colors": "^1.1.2",
